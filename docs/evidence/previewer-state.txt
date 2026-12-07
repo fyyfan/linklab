@@ -1,0 +1,17 @@
+﻿# Previewer 运行与持久化载入证据（2026-12-07）
+
+[INFO][CommandParser.cpp][IsTracePipeNameValid][699][2026-12-07T22:32:34.588]:CommandParser ts: trace_linklab_pipe
+[INFO][CommandParser.cpp][IsLocalSocketNameValid][715][2026-12-07T22:32:34.588]:CommandParser s: phone_linklab_1
+[INFO][StageContext.cpp][SetLoaderJsonPath][64][2026-12-07T22:32:34.591]:set loaderJsonPath: D:\Users\Lenovo\Documents\deepseek-harness\default-workspace\LinkLab\entry\.preview\default\intermediates\loader\default\loader.json successed.
+[ERROR][StageContext.cpp][ParseMockJsonFile][434][2026-12-07T22:32:34.926]:the mockJsonFilePath:D:\Users\Lenovo\Documents\deepseek-harness\default-workspace\LinkLab\entry\.preview\default\intermediates\res\default\mock-config.json is not exist.
+12-07 22:32:34.939 35204 35632 I C03900/Ace: [ace_container.cpp(87)-(0:0:scope)] Save resource adapter bundle: com.yangfan.linklab, module: entry
+12-07 22:32:34.945 35204 35632 I C03900/Ace: [frontend_delegate_declarative.cpp(146)-(0:0:scope)] RunPage:pages/Index
+12-07 22:32:35.053 35204 35632 D C03f00/ArkCompiler: [ecmascript] TransformToNormalizedOhmUrl inputFileName: pages/Index.abc oldEntryPoint: com.yangfan.linklab/entry/ets/pages/Index
+12-07 22:32:35.053 35204 35632 D C03f00/ArkCompiler: [ecmascript] GetModuleNameFromDesc can't find fisrt /: D:\Users\Lenovo\Documents\deepseek-harness\default-workspace\LinkLab\entry\.preview\default\intermediates\loader_out\default\ets\modules.abc
+12-07 22:32:35.054 35204 35632 D C03f00/ArkCompiler: [ecmascript] add file: D:\Users\Lenovo\Documents\deepseek-harness\default-workspace\LinkLab\entry\.preview\default\intermediates\loader_out\default\ets\modules.abc
+12-07 22:32:35.060 35204 35632 I C03925/AceRouter: [jsi_declarative_engine.cpp(1731)-(0:0:scope)] add named router record, name: , bundleName: com.yangfan.linklab, moduleName: entry, pagePath: pages/Index, pageFullPath: entry/src/main/ets/pages/Index, ohmUrl: @bundle:com.yangfan.linklab/entry/ets/pages/Index
+12-07 22:32:35.299 35204 35632 I A0c0d0/JSAPP: [LINKLAB] loaded rules=5 devices=4 raw=2639 recovered=false
+12-07 22:32:35.300 35204 35632 I A0c0d0/JSAPP: [LINKLAB] sync rules=5 devices=4
+12-07 22:32:35.301 35204 35632 I A0c0d0/JSAPP: [LINKLAB] sync rules=5 devices=4
+[INFO][VirtualScreenImpl.cpp][SendPixmap][362][2026-12-07T22:32:35.457]:Get first render buffer
+[INFO][VirtualScreenImpl.cpp][SendPixmap][395][2026-12-07T22:32:35.463]:Send first buffer finish
