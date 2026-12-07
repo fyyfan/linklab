@@ -262,14 +262,14 @@ table(
         ['作品名称', '智舍联动（LinkLab）'],
         ['指定主题', '主题三：联动实验室——智能宿舍自动化规则编排 App'],
         ['姓名（学号）', '杨帆（20230313222）'],
-        ['GitHub账号', '【待填写：本人 GitHub 用户名】'],
-        ['GitHub仓库链接', '【待填写：https://github.com/用户名/linklab】'],
+        ['GitHub账号', 'fyyfan'],
+        ['GitHub仓库链接', 'https://github.com/fyyfan/linklab'],
         ['小组成员', '无（独立完成）'],
         ['开发环境', 'DevEco Studio 5.0.5；HarmonyOS SDK 5.0.5(17)；ArkTS / ArkUI'],
     ],
     [4.2, 10.0], font_size=10
 )
-body('说明：GitHub 账号与仓库链接必须在提交前替换为本人真实信息，并与学习通作业答案处完全一致；缺少任意一项，期末成绩计 0 分。', first_indent=True, size=10, space_after=6)
+body('说明：GitHub 账号为 fyyfan，仓库地址为 https://github.com/fyyfan/linklab；提交前请确认与学习通作业答案处完全一致。', first_indent=True, size=10, space_after=6)
 
 h2('1.2  项目简介')
 body('宿舍是一个典型的“多设备、多环境、多规则”空间：温度高要开空调，湿度高要除湿，光照低要开灯，人离开又要关闭设备。真实使用中，多条规则经常同时命中同一台设备。例如盛夏午后温度 34℃、湿度 71%，“高温制冷”和“闷热通风”都要求控制空调；如果简单按顺序执行，后执行的规则会覆盖先执行的规则，用户既无法解释最终状态，也无法判断哪条规则真正生效。')
@@ -561,14 +561,14 @@ caption('表4.1  本人Git提交记录')
 table(
     ['Commit短哈希', '提交说明', '涉及文件/功能'],
     [
-        ['607a895', 'chore: 初始化 HarmonyOS 工程与应用资源', 'AppScope、build-profile、module.json5、图标与字符串'],
-        ['529d8fe', 'feat(model): 建立规则/设备/场景领域模型', 'model/Models.ets、Defaults.ets'],
-        ['bd7f9ec', 'feat(engine): 实现条件求值、校验与冲突裁决', 'engine/RuleEngine.ets'],
-        ['c90458c', 'feat(data): 实现 Preferences 存档与损坏恢复', 'engine/StateCodec.ets、data/PreferencesStore.ets'],
-        ['ac5f426', 'feat(store): 编排规则用例与执行日志', 'store/LinkLabStore.ets、common/EventBus.ets'],
-        ['c6d1245', 'feat(ui): 完成总览/规则/演练/日志交互', 'pages/Index.ets（1989 行）'],
-        ['4cf2218', 'test: 增加 17 条 Hypium 规则与存档测试', 'entry/src/test/*.test.ets'],
-        ['44ae2b0', 'docs: 补充需求说明书、README、架构图与运行截图', 'README、docs、tools'],
+        ['89afced', 'chore: 初始化 HarmonyOS 工程与应用资源', 'AppScope、build-profile、module.json5、图标与字符串'],
+        ['8351fc5', 'feat(model): 建立规则/设备/场景领域模型', 'model/Models.ets、Defaults.ets'],
+        ['96a946b', 'feat(engine): 实现条件求值、校验与冲突裁决', 'engine/RuleEngine.ets'],
+        ['946b058', 'feat(data): 实现 Preferences 存档与损坏恢复', 'engine/StateCodec.ets、data/PreferencesStore.ets'],
+        ['557d1b0', 'feat(store): 编排规则用例与执行日志', 'store/LinkLabStore.ets、common/EventBus.ets'],
+        ['b81b2b4', 'feat(ui): 完成总览/规则/演练/日志交互', 'pages/Index.ets（1989 行）'],
+        ['57f6ae2', 'test: 增加 17 条 Hypium 规则与存档测试', 'entry/src/test/*.test.ets'],
+        ['c46f172', 'docs: 补充需求说明书、README、架构图与运行截图', 'README、docs、tools'],
     ],
     [2.2, 6.2, 5.8], font_size=9
 )

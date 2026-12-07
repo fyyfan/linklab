@@ -164,11 +164,11 @@ Preferences.get → decodeState() → 版本/结构校验 → 损坏则回退默
 
 ## 10. GitHub 与提交
 
-- GitHub 账号：**【待填写：本人 GitHub 用户名】**
-- 仓库地址：**【待填写：https://github.com/用户名/仓库名】**
+- GitHub 账号：**fyyfan**
+- 仓库地址：**https://github.com/fyyfan/linklab**
 - 本地仓库已初始化，提交记录见 `docs/evidence/git-log.txt`；推送步骤见 `docs/GITHUB_SETUP.md`。
 
-> 学习通答案处必须同时填写有效仓库链接和本人 GitHub 账号，否则期末成绩计 0 分。
+> 学习通答案处必须同时填写上述仓库链接和 GitHub 账号 `fyyfan`，否则期末成绩计 0 分。
 
 ## 11. 学术说明
 
