@@ -182,5 +182,14 @@ Preferences.get → decodeState() → 版本/结构校验 → 损坏则回退默
 | GitHub 仓库 | 见第 10 节；创建/推送步骤见 `docs/GITHUB_SETUP.md` |
 | 需求说明书 | `docs/需求说明书.md` |
 | 测试报告与证据 | `docs/测试报告.md`、`docs/evidence/` |
-| 运行录屏 | 按 `docs/录屏脚本.md` 在 DevEco 模拟器/真机录制，文件名建议 `鸿蒙高级应用开发工程师认证-20230313222-杨帆-期末大作业录屏.mp4` |
+| 运行录屏 | [docs/video/linklab-demo.mp4](docs/video/linklab-demo.mp4)（75 秒，1080p，约 3.7 MB） |
+
+## 13. 运行录屏
+
+实际录屏已放入仓库：[linklab-demo.mp4](docs/video/linklab-demo.mp4)
+
+- 时长：约 75 秒
+- 分辨率：1920×1080
+- 内容：启动 → 调整环境 → 运行联动 → 冲突结果 → 规则页 → 演练页 → 日志页 → 重启恢复
+- 原始录屏由 Windows 桌面录制，压缩后上传；未做内容剪辑。
 
